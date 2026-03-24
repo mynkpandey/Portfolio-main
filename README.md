@@ -4,7 +4,7 @@ Welcome to the source code for my personal developer portfolio! This project fea
 
 ## 📸 Preview
 
-![Portfolio Preview](./public/portfolio-preview.png)
+![Portfolio Preview](./public/portfolio-main.png)
 
 ## ✨ Features
 
