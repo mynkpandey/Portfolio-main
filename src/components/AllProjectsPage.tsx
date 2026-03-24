@@ -36,6 +36,7 @@ const AllProjectsPage = ({
               else if (nameLower.includes('page') || nameLower.includes('replacement')) imageUrl = '/page_replacement_simulator.jpg';
               else if (nameLower.includes('preventive')) imageUrl = '/preventive_maintenance.jpg';
               else if (nameLower.includes('learnova') || nameLower.includes('lernova')) imageUrl = '/Learnova.jpg';
+              else if (nameLower.includes('portfolio-main')) imageUrl = '/portfolio-main.png';
               else if (nameLower.includes('mynkpandey')) imageUrl = '/mynkpandey.png';
               else if (nameLower.includes('ascii')) imageUrl = '/ascii_art.jpg';
               else if (nameLower.includes('leetcode')) imageUrl = '/leetcode_solver.jpg';
